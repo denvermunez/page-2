@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Beginner Guide</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="page">
+
+        <!-- LEFT SIDE TITLE -->
+        <div class="left-section">
+            <p class="small-heading">PAGE 2 GUIDE AND TIPS</p>
+            <h1>Beginner guide</h1>
+            <h2>(controls, maps, game modes)</h2>
+        </div>
+
+        <!-- TOP RIGHT IMAGE -->
+        <div class="top-right">
+            <img src="5ec044f1-a1fd-4f1c-80fb-8a554938698c.jpeg" alt="Game Modes">
+        </div>
+
+        <!-- BOTTOM LEFT IMAGE -->
+        <div class="bottom-left">
+            <img src="0f7d62ef-405d-48d3-ad59-baf60bc1936f.jpeg" alt="Game Controls">
+        </div>
+
+        <!-- BOTTOM RIGHT TEXT -->
+        <div class="bottom-right">
+            <p>
+                <strong>Hardpoint (Elite | 150 Points)</strong> Objective-based mode.
+                Teams fight to control rotating “hardpoint” zones on the map.
+                Staying inside the zone earns points for the team.
+                First team to reach the score limit wins.
+            </p>
+
+            <p>
+                <strong>Search & Destroy (Elite | 8 Rounds)</strong>
+                A limited-time variant of Search & Destroy.
+                Players earn in-game cash by getting kills, planting/defusing bombs,
+                or completing rounds.
+            </p>
+
+            <p>
+                <strong>Frontline (Elite | 60 Points)</strong>
+                Similar to Team Deathmatch, but each player respawns
+                at their team’s base.
+            </p>
+
+            <p>
+                <strong>Team Deathmatch (Elite | 50 Points)</strong>
+                Classic COD mode. Two teams compete to reach the kill limit first.
+                Fast-paced and simple.
+            </p>
+        </div>
+
+    </div>
+    <style>* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #3b003b; /* dark purple */
+    font-family: Arial, Helvetica, sans-serif;
+    color: white;
+}
+
+/* MAIN GRID LAYOUT */
+.page {
+    width: 90%;
+    margin: 40px auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: auto auto;
+    gap: 40px;
+}
+
+/* LEFT TITLE SECTION */
+.left-section {
+    grid-column: 1 / 2;
+}
+
+.small-heading {
+    color: #d4a3ff;
+    font-size: 16px;
+    letter-spacing: 1px;
+    margin-bottom: 15px;
+}
+
+.left-section h1 {
+    font-size: 48px;
+    color: #e69cff;
+    margin-bottom: 10px;
+}
+
+.left-section h2 {
+    font-size: 34px;
+    color: #e69cff;
+    font-weight: 600;
+}
+
+/* IMAGES */
+.top-right img,
+.bottom-left img {
+    width: 100%;
+    border-radius: 8px;
+}
+
+/* TEXT DESCRIPTION */
+.bottom-right {
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.bottom-right p {
+    margin-bottom: 15px;
+}
+
+.bottom-right strong {
+    color: #ffffff;
+}
+
+/* RESPONSIVE DESIGN */
+@media (max-width: 900px) {
+    .page {
+        grid-template-columns: 1fr;
+    }
+
+    .left-section h1 {
+        font-size: 36px;
+    }
+
+    .left-section h2 {
+        font-size: 24px;
+    }
+}
+</style>
+
+</body>
+</html>
